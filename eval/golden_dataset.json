@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "question": "What is LLM?",
+    "expected_answer": "According to the LLM Training Handout, a large language model (LLM) is a neural network trained on very large amounts of text.",
+    "expected_source": "LLM_Training_Handout.pdf",
+    "evidence": [
+      "neural",
+      "network",
+      "trained",
+      "large",
+      "text"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "How many types of LLMs are there?",
+    "expected_answer": "According to the LLM Training Handout, there are several types of LLMs, including:\n\n1. Base (completion) models\n2. Instruction-tuned (chat) models. These two types of models differ in their training objectives and behavior.",
+    "expected_source": "LLM_Training_Handout.pdf",
+    "evidence": [
+      "completion",
+      "chat",
+      "Dense",
+      "MoE",
+      "different",
+      "training",
+      "objectives",
+      "behavior"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "What is Token?",
+    "expected_answer": "Token is a unit of text that represents a single element, such as a word, character, or subword.",
+    "expected_source": "LLM_Training_Handout.pdf",
+    "evidence": [
+      "Words",
+      "language",
+      "count",
+      "percentage",
+      "bill, rate-limit",
+      "context windows"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What is embeddings?",
+    "expected_answer": "An embeddings refer to the process of converting token IDs into vectors, where each vector represents the meaning and relationships of a token in a specific context. These vectors are shaped to group tokens used in similar contexts together, allowing for the encoding of meaning and relationships in a high-dimensional space. In essence, embeddings are a way to represent words or tokens as numerical vectors that capture their semantic meaning and relationships, enabling the model to understand and generate text that is coherent and contextually relevant.",
+    "expected_source": "LLM_Training_Handout.pdf",
+    "evidence": [
+      "numeric representation",
+      "vector",
+      "token",
+      "relationships",
+      "context",
+      "coherent",
+      "relavent"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "How LLMs are created and trained?",
+    "expected_answer": "The stages of creating and training an LLM are:\n\n1. Data collection, cleaning, and filtering\n2. Pre-training foundation (base) model\n3. Supervised fine-tuning\n4. Alignment using RLHF/DPO",
+    "expected_source": "LLM_Training_Handout.pdf",
+    "evidence": [
+      "Data collection, cleaning, filtering",
+      "Pretrained model",
+      "Supervised Fine Tuning",
+      "RHLF/DPO"
+    ]
+  }
+]
